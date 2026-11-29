@@ -2,7 +2,7 @@
 Hi! I'm Nick. I'm currently a student studying computer science at UCLA and building a career in games and software. In my free time I make my own games, cool graphics projects, and improve my home server. If you want to learn more [checkout my resume](https://github.com/0megq/0megq/blob/main/res/Resume_10_27.pdf) or look below for a small portfolio showcasing those projects. Enjoy!
 
 ## Jump to a specific project with the links below:
-- 🟢 [Particle Engine Project](#particle-engine): A 3D particle system made with C++ and Raylib (a simple graphics library). Implementing custom spatial partitioning algorithms (octree, sweep and prune, etc.) for efficient collision detection.
+- 🟢 [Particle Engine Project](#particle-engine): A 3D particle system made with C++ and Raylib (a simple graphics library). Implementing mesh instancing in Raylib's RLGL for efficient rendering, and custom spatial partitioning algorithms (octree, sweep and prune, etc.) for efficient collision detection. 3000 particles at 60 fps.
 - 🐂 [Holstein Collection Inc.](#godot-wild-jam93): A visual novel game built by a team of 5 in under 9 days for the Godot Wild Jam #93. I implemented a custom dialog engine to import story text files written in Twine (a story-writing tool).
 - 👺 [Trials of Yarbil](#toy): A top-down action game released to Steam, and developed without an engine in Odin (a C-like language) and Raylib. This was a solo project where I built core engine systems like smoothed A* pathfinding, level editors, dynamic enemy behavior with state machines, and game serialization.
 - 🖥 [Home Server](#home-server): A home server built using a Raspberry Pi 4 which hosts several apps like File Browser and uses Tailscale for remote access.
